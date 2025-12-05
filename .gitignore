@@ -1,0 +1,4 @@
+precios.db 
+__pycache__/ 
+.vscode/ 
+*.pyc 
