@@ -1,14 +1,13 @@
-# PRECIO JUSTO BOLIVIA
+# 🛒 Precio Justo Bolivia
 
-## INSTALACIÓN
+Aplicación web para verificar precios de la canasta familiar en Bolivia.
 
-1. Instalar Python desde: https://www.python.org/downloads/
+## 🚀 Cómo usar
 
-2. Instalar dependencias:
-pip install -r requirements.txt
+### 1. Instalar Python
+Descarga desde: [python.org](https://www.python.org/downloads/)
 
-## EJECUTAR
-
-python App.py
-
-Luego abrir navegador en: http://localhost:5000
+### 2. Clonar este repositorio
+```bash
+git clone https://github.com/Ezequiel2709/precio-justo-bolivia1.git
+cd precio-justo-bolivia1
